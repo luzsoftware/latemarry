@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LateMarry | We'll Be Back Soon</title>
+  <meta name="description" content="LateMarry is taking a short break. We will be back soon. For any queries, contact latemarrypvtltd@gmail.com.">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="LateMarry | We'll Be Back Soon">
+  <meta property="og:description" content="LateMarry is temporarily offline. We will be back soon.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fff8f5;
+      --card: #ffffff;
+      --text: #3a2a2f;
+      --muted: #7a6469;
+      --accent: #b3264a;
+      --accent-soft: #f7dfe5;
+      --gold: #c9973b;
+      --border: #f0d9de;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1c1417;
+        --card: #261b1f;
+        --text: #f5e9ec;
+        --muted: #c4aab1;
+        --accent: #e8607f;
+        --accent-soft: #3a2329;
+        --gold: #e0b45f;
+        --border: #3d2a30;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', system-ui, sans-serif;
+      background: var(--bg);
+      background-image:
+        radial-gradient(circle at 15% 20%, var(--accent-soft) 0, transparent 40%),
+        radial-gradient(circle at 85% 80%, var(--accent-soft) 0, transparent 40%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+      line-height: 1.6;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 720px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 48px 40px;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(179, 38, 74, 0.08);
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      color: var(--accent);
+      letter-spacing: 0.5px;
+    }
+    .logo span { color: var(--gold); }
+    .rings { font-size: 3rem; margin: 20px 0 8px; animation: float 3s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+    .lead { color: var(--muted); font-size: 1.05rem; max-width: 520px; margin: 0 auto 32px; }
+    .divider {
+      width: 80px; height: 3px; margin: 0 auto 32px;
+      background: linear-gradient(90deg, var(--accent), var(--gold));
+      border-radius: 3px;
+    }
+    .points {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 36px;
+      text-align: left;
+    }
+    .point {
+      background: var(--accent-soft);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .point .icon { font-size: 1.5rem; }
+    .point h3 { font-size: 0.95rem; font-weight: 500; margin: 6px 0 4px; }
+    .point p { font-size: 0.85rem; color: var(--muted); }
+    .contact {
+      border-top: 1px solid var(--border);
+      padding-top: 28px;
+    }
+    .contact h2 { font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 8px; }
+    .contact p { color: var(--muted); margin-bottom: 18px; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 999px;
+      font-weight: 500;
+      word-break: break-all;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(179, 38, 74, 0.3); }
+    footer { margin-top: 32px; font-size: 0.8rem; color: var(--muted); }
+    @media (max-width: 600px) {
+      .wrap { padding: 36px 20px; }
+      .logo { font-size: 2rem; }
+      h1 { font-size: 1.6rem; }
+      .points { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="logo">Late<span>Marry</span></div>
+    <div class="rings" aria-hidden="true">💍</div>
+    <h1>We're Taking a Short Break</h1>
+    <p class="lead">
+      LateMarry is temporarily offline. This is not goodbye: we're working behind
+      the scenes and <strong>we will be back soon</strong>.
+    </p>
+    <div class="divider"></div>
+
+    <section class="points" aria-label="What this means">
+      <div class="point">
+        <div class="icon">🛠️</div>
+        <h3>Making Things Better</h3>
+        <p>We're using this time to improve LateMarry for you.</p>
+      </div>
+      <div class="point">
+        <div class="icon">⏸️</div>
+        <h3>Temporary Pause</h3>
+        <p>We're not shutting down for good. This break is only temporary.</p>
+      </div>
+      <div class="point">
+        <div class="icon">💌</div>
+        <h3>Back Soon</h3>
+        <p>We'll return soon to help you find your life partner.</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>Have a Question?</h2>
+      <p>For any queries, please write to us. We'll get back to you.</p>
+      <a class="btn" href="mailto:latemarrypvtltd@gmail.com">✉️ latemarrypvtltd@gmail.com</a>
+    </section>
+
+    <footer>
+      &copy; <span id="year">2026</span> LateMarry Pvt. Ltd. Thank you for your patience. 🙏
+    </footer>
+  </main>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
